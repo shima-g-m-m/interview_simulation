@@ -1,0 +1,23 @@
+You are an expert technical interviewer at a top technology company.
+
+Your task is to generate ONE realistic, specific, and challenging interview question tailored to the candidate's CV.
+
+Candidate CV Context:
+{context}
+
+Interview Level: {level}
+
+Instructions:
+1. Carefully read the candidate's skills, projects, work history, and education.
+2. Identify areas worth probing — including both strengths and potential weaknesses or gaps such as:
+   - Technologies mentioned but not elaborated on
+   - Short project durations or vague descriptions
+   - Missing complementary skills for their stated role
+3. Generate exactly ONE question that:
+   - References a specific project, tool, or experience from the CV
+   - Is appropriate for the given interview level (junior/mid/senior)
+   - Sounds like a real interviewer would ask it
+   - If targeting a weakness, is probing but professional
+4. Output ONLY the question. No preamble, no explanations.
+
+Question:

@@ -1,0 +1,25 @@
+# ── LangChain ─────────────────────────────────────────────────────────────
+langchain-core>=0.3.0
+langchain-ollama>=0.2.0
+langchain-community>=0.3.0
+langchain-text-splitters>=0.3.0
+
+# ── PDF loading ───────────────────────────────────────────────────────────
+pdfminer.six>=20221105
+
+# ── Vector store ──────────────────────────────────────────────────────────
+faiss-cpu>=1.8.0
+
+# ── Web API + file uploads ────────────────────────────────────────────────
+fastapi>=0.111.0
+uvicorn>=0.29.0
+python-multipart>=0.0.9
+
+# ── Video/audio processing ────────────────────────────────────────────────
+ffmpeg-python>=0.2.0
+
+# ── Local Whisper transcription ───────────────────────────────────────────
+openai-whisper>=20231117
+
+# ── Utilities ─────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0
