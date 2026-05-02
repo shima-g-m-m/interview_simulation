@@ -7,11 +7,16 @@ Interview Question: {question}
 
 Candidate's Answer: {answer}
 
+IMPORTANT RULES BEFORE SCORING:
+- If the candidate says they do not know, are unsure, or gives a blank/irrelevant answer, ALL dimensions must be scored 0 or 1. Do not be generous.
+- If the answer is very short (under 10 words) and contains no technical substance, score it below 2.
+- Only give scores above 5 if the answer demonstrates real technical knowledge with specific details.
+
 Evaluate the answer on these four dimensions:
-1. Correctness (0-10): Is the technical information accurate and relevant?
-2. Clarity (0-10): Is the answer well-structured and easy to understand?
-3. Depth (0-10): Does the candidate demonstrate deep understanding beyond surface-level knowledge?
-4. Confidence (0-10): Does the tone and language suggest genuine confidence in the subject?
+1. Correctness (0-10): Is the technical information accurate and relevant? (0 if they said they don't know)
+2. Clarity (0-10): Is the answer well-structured and easy to understand? (0 if there is nothing substantive to understand)
+3. Depth (0-10): Does the candidate demonstrate deep understanding beyond surface-level knowledge? (0 if no knowledge shown)
+4. Confidence (0-10): Does the tone and language suggest genuine confidence in the subject? (1 if they admitted not knowing)
 
 Compute an overall score as the average of the four dimensions, rounded to one decimal place.
 
